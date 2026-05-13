@@ -1,47 +1,20 @@
-<div align="center">
+> Ship small. Iterate often.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=180&section=header&text=sps818&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+### Now
 
-<a href="https://github.com/sps818">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Parker+%F0%9F%91%8B;PM+%C2%B7+AI-Coding+practitioner;%E5%81%9A%E4%BA%A7%E5%93%81%EF%BC%8C%E4%B9%9F%E5%86%99%E4%BB%A3%E7%A0%81;Bridging+ideas+and+production+code" alt="Typing SVG" />
-</a>
+- Shipping internal tools with Claude Code as the daily driver
+- Digging into AI-assisted delivery workflows
+- Sharpening Java + Vue through real product work
 
-</div>
+### Stack
 
----
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-### 👋 whoami
-
-```bash
-$ cat ~/.profile
-NAME="Parker"
-ROLE="Project Manager"
-WORKFLOW="AI-Coding driven delivery"
-MARKETS=("CN" "KR")
-STACK=(Java SpringBoot MyBatisPlus Python Vue3 MySQL Linux)
-```
-
-> **EN** — PM by title, builder by habit. I ship Java/Vue products with AI in the loop — not as a novelty, as the workflow.
->
-> **中文** — 项目管理出身，用 AI Coding 把想法跑成线上代码。做产品，也写代码；不堆抽象，不留半成品。
-
----
-
-### 🧭 Principles / 原则
-
-| EN | 中文 |
-| --- | --- |
-| Code over comments | 少注释，让代码自解释 |
-| Small reversible steps | 小步可逆，不留半成品 |
-| Repetition beats premature abstraction | 3 行重复优于过早抽象 |
-| Polite agreement is noise | 礼貌性赞同是噪声 |
-
----
-
-<div align="center">
-
-<sub>⌨️ Crafted with care · 2026</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=80&section=footer" />
-
-</div>
+![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/-Cursor-000000?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTExLjkyNS41OTRMMjIuOTcgNi43MjF2MTAuMTQ1TDExLjkyNSAyMy4wMDdMLjg4IDE2Ljg2NlY2LjcyMnoiLz48L3N2Zz4=&logoColor=white)
+![Neovim](https://img.shields.io/badge/-Neovim-57A143?style=flat&logo=neovim&logoColor=white)
